@@ -1,0 +1,26 @@
+# Generated database: never commit it (recreate with Final_project_generate_data.R)
+*.duckdb
+*.duckdb.wal
+*.wal
+
+# R / RStudio temporary files
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+
+# OS, editor and Office temporary files
+.DS_Store
+Thumbs.db
+*~
+*.tmp
+*.swp
+~$*
+
+# Secrets and local credentials
+.Renviron
+.env
+*.pem
+*.key
+credentials*
